@@ -305,14 +305,18 @@ a { color: inherit; }
 .about__text { min-width: 0; }
 .about__text .label { margin-bottom: 1.5rem; }
 
-.about__quote {
-  margin: 0;
+.about__body { max-width: 38rem; }
+.about__body p { margin: 0 0 1em; }
+.about__body p:first-child {
+  margin-bottom: 0.6em;
   font-family: var(--font-display);
   font-size: var(--step-3);
   font-style: italic;
   font-weight: 400;
   line-height: 1.1;
+  text-wrap: balance;
 }
+.about__body p:last-child { margin-bottom: 0; }
 
 /* Contact */
 .contact {

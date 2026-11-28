@@ -1,0 +1,5 @@
+exclude:
+  - README.md
+  - DESIGN.md
+  - PLAN.md
+  - originals

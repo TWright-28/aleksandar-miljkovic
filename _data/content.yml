@@ -1,0 +1,97 @@
+# ================================================================
+#  THE WORDS ON YOUR WEBSITE
+#
+#  Change any text after a colon ( : ), then scroll down and click
+#  the green "Commit changes..." button. Your site updates in about
+#  a minute.
+#
+#  Three rules keep the page working:
+#    1. Keep the spaces at the start of each line exactly as they are.
+#    2. Keep the word before each colon (title:, amazon:, blurb:) as it is.
+#    3. In a blurb, leave an empty line between paragraphs.
+#
+#  Lines that start with # (like these) are notes for you. The
+#  website ignores them.
+# ================================================================
+
+
+# ---------- Your name, shown at the top of the page ----------
+name: Aleksandar Miljkovic
+
+# ---------- The small gold word under your name ----------
+role: Author
+
+
+# ---------- Contact ----------
+# The email address the "Email me" button opens.
+email: you@example.com
+
+# Your Formspree form ID, so the message form reaches your inbox.
+# Sign up free at formspree.io, make a form, and copy the code after
+# "/f/" in its address (for example, xyzabcd). Paste it here.
+form_id: REPLACE_ME
+
+
+# ---------- Social links at the bottom of the page ----------
+instagram: https://www.instagram.com/aleksandar.miljkovic89/
+facebook: https://www.facebook.com/maki.miljkovic/
+
+
+# ---------- About ----------
+# The first paragraph is shown large. Any paragraphs after it are
+# shown as normal text.
+about: |
+  I am different.
+
+
+# ================================================================
+#  BOOKS
+#
+#  Books show on the site in the order they are listed here.
+#
+#  To add a book: upload its cover to the "images" folder, then copy
+#  one whole book (from its "- title:" line down to the end of its
+#  blurb), paste it where you want it in the list, and change the
+#  words.
+#
+#  To remove a book: delete its whole block.
+# ================================================================
+books:
+
+  - title: Rain Dogs
+    cover: rain-dogs.jpg
+    amazon: https://www.amazon.com/dp/B0BG98GZ3S
+    blurb: |
+      When Shane gambles away all of his family savings, he finds himself alone, abandoned, and homeless.
+
+      With every rising dawn, he falls deeper into the abyss.
+
+      A glimmer of hope, in the form of a dog named Street, gives Shane the strength to try to turn things around one last time.
+
+      But Street is running out of time to help his friend as he battles a deadly heart disease, and every heartbeat could be his last.
+
+  - title: The Redhead
+    cover: the-redhead.jpg
+    amazon: https://www.amazon.com/dp/1777521203
+    blurb: |
+      Each year, precisely two naturally red-haired women disappear in Vancouver. Greta Morel was the first victim ten years ago, followed by another nineteen women until today. The mysterious people responsible for their disappearance left no trace while staging every abduction to look like each woman willingly left everything behind.
+
+      The lack of evidence of the potential crime had the Vancouver Police prioritizing the other cases.
+
+      However, when a piece of information regarding all the missing women gets passed on to Cliff Mason, an old-fashioned Chief of Police is forced to work on it with Buster McRoy, a devious Miami Detective whose celebrity career is built on lies.
+
+      But all hope shatters like a glass vase as yet another redhead gets abducted in front of their noses.
+
+  - title: The Greatest Villain
+    cover: the-greatest-villain.jpg
+    amazon: https://www.amazon.com/dp/B09V96S72T
+    # Optional: an earlier edition under another name. Delete these two
+    # lines for books that don't have one.
+    earlier_edition: The Nobodies
+    earlier_edition_link: https://www.amazon.ca/dp/B08R81DP8Y
+    blurb: |
+      How can anyone determine if someone is a hero or a villain? Most people believe it's through their actions. But what if someone's actions seem cruel now, but they're being done to bring about a "better tomorrow"?
+
+      Connor Jones has spent the last thirty years of his life leading a secret organization called The Nobodies. They hire a select group of regular people with no police record to murder those whom The Nobodies deem to be the most dangerous people in the world, paying them huge amounts of money to do so and thereby making the murders almost impossible to solve. Despite the fact they are killing people, The Nobodies think they are saving many human lives and maintaining the balance on this planet.
+
+      However, everything changes when Connor begins to think the group is getting too big, and he starts to target some of the assassins themselves. He comes to believe that, good or bad, all humans are the biggest enemy this world has ever faced, and Connor decides the only way to save this planet is to become its greatest villain.
