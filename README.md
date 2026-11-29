@@ -63,7 +63,7 @@ Upload a new photo to the [images folder](https://github.com/TWright-28/aleksand
 
 | File name | Where it shows |
 |---|---|
-| `author.jpg` | Top of the page |
+| `main-photo.jpg` | Top of the page |
 | `about.jpg` | About section |
 | `rain-dogs.jpg`, `the-redhead.jpg`, `the-greatest-villain.jpg` | Book covers |
 

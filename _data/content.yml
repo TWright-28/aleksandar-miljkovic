@@ -24,7 +24,7 @@ role: Author
 
 # ---------- Contact ----------
 # The email address the "Email me" button opens.
-email: you@example.com
+email: aleksandar.miljkovic13@yahoo.co.uk
 
 # Your Formspree form ID, so the message form reaches your inbox.
 # Sign up free at formspree.io, make a form, and copy the code after
@@ -32,9 +32,8 @@ email: you@example.com
 form_id: REPLACE_ME
 
 
-# ---------- Social links at the bottom of the page ----------
+# ---------- Social link at the bottom of the page ----------
 instagram: https://www.instagram.com/aleksandar.miljkovic89/
-facebook: https://www.facebook.com/maki.miljkovic/
 
 
 # ---------- About ----------
