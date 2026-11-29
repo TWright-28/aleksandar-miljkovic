@@ -107,8 +107,10 @@
           <a class="button button--ghost" href="mailto:{{ c.email }}">Email me</a>
         </div>
 
-        <form class="form" action="https://formspree.io/f/{{ c.form_id }}" method="POST">
+        <form class="form" action="https://formsubmit.co/{{ c.email }}" method="POST">
           <p class="form__lead">Or send a message here.</p>
+          <input type="hidden" name="_subject" value="New message from your website">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
           <div class="field">
             <label for="name">Name</label>
             <input id="name" name="name" type="text" autocomplete="name" required>

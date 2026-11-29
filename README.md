@@ -37,12 +37,12 @@ Lines that start with `#` are notes for you. The website ignores them.
 Open [the words file](https://github.com/TWright-28/aleksandar-miljkovic/edit/main/_data/content.yml), find the sentence, fix it, and commit.
 
 ### Change your email address
-In the words file, change the line that starts with `email:`.
+In the words file, change the line that starts with `email:`. The message form will send to the new address after you activate it (see below).
 
-### Turn on the message form
-1. Sign up free at [formspree.io](https://formspree.io) and make a new form.
-2. Its address ends in `/f/` and then a short code, like `xyzabcd`. Copy that code.
-3. In the words file, replace `REPLACE_ME` on the `form_id:` line with your code.
+### Messages from the form on your site
+Messages people send through the form on your site come to your email from **FormSubmit**.
+
+The first time anyone sends one, FormSubmit emails you instead, asking you to confirm. Open that email and click **Activate Form**. You only do this once, and again only if you change your email address. If you can't find the email, check your spam folder.
 
 ### Write a longer bio
 In the words file, add paragraphs under `about:`. Indent them the same way, and leave an empty line between them. The first paragraph shows large. The rest show as normal text.

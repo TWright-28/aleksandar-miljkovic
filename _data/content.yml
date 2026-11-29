@@ -23,13 +23,9 @@ role: Author
 
 
 # ---------- Contact ----------
-# The email address the "Email me" button opens.
+# The email address the "Email me" button opens. Messages from the
+# form on your site are sent here too.
 email: aleksandar.miljkovic13@yahoo.co.uk
-
-# Your Formspree form ID, so the message form reaches your inbox.
-# Sign up free at formspree.io, make a form, and copy the code after
-# "/f/" in its address (for example, xyzabcd). Paste it here.
-form_id: REPLACE_ME
 
 
 # ---------- Social link at the bottom of the page ----------
