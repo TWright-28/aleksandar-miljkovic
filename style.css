@@ -193,11 +193,10 @@ a { color: inherit; }
 }
 
 .hero__photo {
-  align-self: center;
   justify-self: end;
   width: 100%;
-  max-width: 28rem;
-  margin-block: clamp(2.5rem, 6vw, 4.5rem);
+  max-width: 32rem;
+  margin-top: 2rem;
 }
 
 /* Sections */
@@ -437,9 +436,9 @@ a { color: inherit; }
   .hero__inner { grid-template-columns: 1fr; gap: 0; }
   .hero__text { padding-bottom: 1.5rem; }
   .hero__photo {
-    justify-self: start;
-    max-width: min(24rem, 100%);
-    margin-block: 0 3rem;
+    justify-self: center;
+    max-width: min(26rem, 100%);
+    margin-top: 0;
   }
 
   .book,
